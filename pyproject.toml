@@ -1,6 +1,6 @@
 [project]
 name = "bettertranslator"
-version = "0.1.0"
+version = "1.0.0"
 description = "Context-aware word-by-word English reading companion for Windows"
 requires-python = ">=3.12,<3.13"
 dependencies = [
