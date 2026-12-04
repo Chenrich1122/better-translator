@@ -1,0 +1,1138 @@
+{
+  "cases": [
+    {
+      "description": "少量 native 文本 + 大面积图片文本（区域 OCR）",
+      "id": "mixed-region-ocr",
+      "kind": "mixed",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "id": "b-native",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    98.175,
+                    317.1789,
+                    113.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-native",
+                  "origin": [
+                    72.0,
+                    110.0
+                  ],
+                  "paragraph": 0,
+                  "text": "A native line introduces the scanned region below."
+                }
+              ],
+              "reading_order": 0,
+              "render": "native",
+              "type": "paragraph"
+            },
+            {
+              "id": "b-image-heading",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    150.65,
+                    304.0919,
+                    175.382
+                  ],
+                  "bold": false,
+                  "font_size": 18.0,
+                  "id": "l-image-title",
+                  "origin": [
+                    72.0,
+                    170.0
+                  ],
+                  "paragraph": 1,
+                  "text": "Mixed Page Region Example"
+                }
+              ],
+              "reading_order": 1,
+              "render": "image",
+              "type": "heading"
+            },
+            {
+              "id": "b-image-body",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    197.1,
+                    303.4559,
+                    213.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-image-body1",
+                  "origin": [
+                    72.0,
+                    210.0
+                  ],
+                  "paragraph": 2,
+                  "text": "The scanned region contains this sentence."
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    212.1,
+                    285.4319,
+                    228.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-image-body2",
+                  "origin": [
+                    72.0,
+                    225.0
+                  ],
+                  "paragraph": 2,
+                  "text": "It is recognized by the region OCR path."
+                }
+              ],
+              "reading_order": 2,
+              "render": "image",
+              "type": "paragraph"
+            }
+          ],
+          "height": 842.0,
+          "page": 1,
+          "width": 595.0
+        }
+      ]
+    },
+    {
+      "description": "正文 + 图注行",
+      "id": "native-caption",
+      "kind": "native",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "id": "b-body",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    138.175,
+                    421.745,
+                    153.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-body1",
+                  "origin": [
+                    72.0,
+                    150.0
+                  ],
+                  "paragraph": 0,
+                  "text": "The body paragraph discusses the pipeline in enough detail to stay text."
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    153.175,
+                    383.861,
+                    168.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-body2",
+                  "origin": [
+                    72.0,
+                    165.0
+                  ],
+                  "paragraph": 0,
+                  "text": "A second body line keeps the paragraph connected to the page."
+                }
+              ],
+              "reading_order": 0,
+              "render": "native",
+              "type": "paragraph"
+            },
+            {
+              "id": "b-caption",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    208.175,
+                    290.2619,
+                    223.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-caption",
+                  "origin": [
+                    72.0,
+                    220.0
+                  ],
+                  "paragraph": 1,
+                  "text": "Figure 1: Overview of the document pipeline."
+                }
+              ],
+              "reading_order": 1,
+              "render": "native",
+              "type": "caption"
+            }
+          ],
+          "height": 842.0,
+          "page": 1,
+          "width": 595.0
+        }
+      ]
+    },
+    {
+      "description": "页眉、正文、脚注、页脚",
+      "id": "native-header-footer-footnote",
+      "kind": "native",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "id": "b-header",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    30.325,
+                    162.522,
+                    42.691
+                  ],
+                  "bold": false,
+                  "font_size": 9.0,
+                  "id": "l-header",
+                  "origin": [
+                    72.0,
+                    40.0
+                  ],
+                  "paragraph": 0,
+                  "text": "EVALUATION NOTES"
+                }
+              ],
+              "reading_order": 0,
+              "render": "native",
+              "type": "header"
+            },
+            {
+              "id": "b-body",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    288.175,
+                    306.773,
+                    303.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-body1",
+                  "origin": [
+                    72.0,
+                    300.0
+                  ],
+                  "paragraph": 1,
+                  "text": "The main body discusses the evaluation corpus."
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    303.175,
+                    292.759,
+                    318.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-body2",
+                  "origin": [
+                    72.0,
+                    315.0
+                  ],
+                  "paragraph": 1,
+                  "text": "It stays between the header and the footnote."
+                }
+              ],
+              "reading_order": 1,
+              "render": "native",
+              "type": "paragraph"
+            },
+            {
+              "id": "b-footnote",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    750.325,
+                    277.11,
+                    762.691
+                  ],
+                  "bold": false,
+                  "font_size": 9.0,
+                  "id": "l-footnote",
+                  "origin": [
+                    72.0,
+                    760.0
+                  ],
+                  "paragraph": 2,
+                  "text": "1 Footnote text explains the source of the numbers."
+                }
+              ],
+              "reading_order": 2,
+              "render": "native",
+              "type": "footnote"
+            },
+            {
+              "id": "b-footer",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    810.325,
+                    118.035,
+                    822.691
+                  ],
+                  "bold": false,
+                  "font_size": 9.0,
+                  "id": "l-footer",
+                  "origin": [
+                    72.0,
+                    820.0
+                  ],
+                  "paragraph": 3,
+                  "text": "Page 1 of 1"
+                }
+              ],
+              "reading_order": 3,
+              "render": "native",
+              "type": "footer"
+            }
+          ],
+          "height": 842.0,
+          "page": 1,
+          "width": 595.0
+        }
+      ]
+    },
+    {
+      "description": "项目符号列表",
+      "id": "native-list",
+      "kind": "native",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "id": "b-li1",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    137.1,
+                    240.732,
+                    153.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-li1",
+                  "origin": [
+                    72.0,
+                    150.0
+                  ],
+                  "paragraph": 0,
+                  "text": "- Collect the source documents."
+                }
+              ],
+              "reading_order": 0,
+              "render": "native",
+              "type": "list_item"
+            },
+            {
+              "id": "b-li2",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    167.1,
+                    221.412,
+                    183.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-li2",
+                  "origin": [
+                    72.0,
+                    180.0
+                  ],
+                  "paragraph": 1,
+                  "text": "- Extract the text and layout."
+                }
+              ],
+              "reading_order": 1,
+              "render": "native",
+              "type": "list_item"
+            },
+            {
+              "id": "b-li3",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    197.1,
+                    241.392,
+                    213.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-li3",
+                  "origin": [
+                    72.0,
+                    210.0
+                  ],
+                  "paragraph": 2,
+                  "text": "- Record the evaluation metrics."
+                }
+              ],
+              "reading_order": 2,
+              "render": "native",
+              "type": "list_item"
+            }
+          ],
+          "height": 842.0,
+          "page": 1,
+          "width": 595.0
+        }
+      ]
+    },
+    {
+      "description": "标题 + 两个正文段落",
+      "id": "native-single-column",
+      "kind": "native",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "id": "b-title",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    66.35,
+                    411.922,
+                    96.578
+                  ],
+                  "bold": false,
+                  "font_size": 22.0,
+                  "id": "l-title",
+                  "origin": [
+                    72.0,
+                    90.0
+                  ],
+                  "paragraph": 0,
+                  "text": "Document Understanding Baseline"
+                }
+              ],
+              "reading_order": 0,
+              "render": "native",
+              "type": "title"
+            },
+            {
+              "id": "b-para1",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    137.1,
+                    312.7679,
+                    153.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-p1a",
+                  "origin": [
+                    72.0,
+                    150.0
+                  ],
+                  "paragraph": 1,
+                  "text": "The quick brown fox jumps over the lazy dog."
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    152.1,
+                    327.4679,
+                    168.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-p1b",
+                  "origin": [
+                    72.0,
+                    165.0
+                  ],
+                  "paragraph": 1,
+                  "text": "This sentence is used to test the native pipeline."
+                }
+              ],
+              "reading_order": 1,
+              "render": "native",
+              "type": "paragraph"
+            },
+            {
+              "id": "b-para2",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    197.1,
+                    322.7999,
+                    213.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-p2a",
+                  "origin": [
+                    72.0,
+                    210.0
+                  ],
+                  "paragraph": 2,
+                  "text": "A second paragraph follows on the same page."
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    212.1,
+                    325.4279,
+                    228.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-p2b",
+                  "origin": [
+                    72.0,
+                    225.0
+                  ],
+                  "paragraph": 2,
+                  "text": "It contains simple English words for recognition."
+                }
+              ],
+              "reading_order": 2,
+              "render": "native",
+              "type": "paragraph"
+            }
+          ],
+          "height": 842.0,
+          "page": 1,
+          "width": 595.0
+        }
+      ]
+    },
+    {
+      "description": "3×3 文本表格（平铺 table 块，无单元格结构）",
+      "id": "native-table",
+      "kind": "native",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "id": "b-table",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    137.1,
+                    104.004,
+                    153.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-r1c1",
+                  "origin": [
+                    72.0,
+                    150.0
+                  ],
+                  "paragraph": 0,
+                  "text": "Name"
+                },
+                {
+                  "bbox": [
+                    220.0,
+                    137.1,
+                    241.348,
+                    153.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-r1c2",
+                  "origin": [
+                    220.0,
+                    150.0
+                  ],
+                  "paragraph": 0,
+                  "text": "Age"
+                },
+                {
+                  "bbox": [
+                    380.0,
+                    137.1,
+                    400.664,
+                    153.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-r1c3",
+                  "origin": [
+                    380.0,
+                    150.0
+                  ],
+                  "paragraph": 0,
+                  "text": "City"
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    149.1,
+                    98.004,
+                    165.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-r2c1",
+                  "origin": [
+                    72.0,
+                    162.0
+                  ],
+                  "paragraph": 0,
+                  "text": "Alice"
+                },
+                {
+                  "bbox": [
+                    220.0,
+                    149.1,
+                    233.344,
+                    165.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-r2c2",
+                  "origin": [
+                    220.0,
+                    162.0
+                  ],
+                  "paragraph": 0,
+                  "text": "30"
+                },
+                {
+                  "bbox": [
+                    380.0,
+                    149.1,
+                    405.332,
+                    165.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-r2c3",
+                  "origin": [
+                    380.0,
+                    162.0
+                  ],
+                  "paragraph": 0,
+                  "text": "NYC"
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    161.1,
+                    93.348,
+                    177.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-r3c1",
+                  "origin": [
+                    72.0,
+                    174.0
+                  ],
+                  "paragraph": 0,
+                  "text": "Bob"
+                },
+                {
+                  "bbox": [
+                    220.0,
+                    161.1,
+                    233.344,
+                    177.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-r3c2",
+                  "origin": [
+                    220.0,
+                    174.0
+                  ],
+                  "paragraph": 0,
+                  "text": "25"
+                },
+                {
+                  "bbox": [
+                    380.0,
+                    161.1,
+                    446.036,
+                    177.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-r3c3",
+                  "origin": [
+                    380.0,
+                    174.0
+                  ],
+                  "paragraph": 0,
+                  "text": "Los Angeles"
+                }
+              ],
+              "reading_order": 0,
+              "render": "native",
+              "type": "table"
+            }
+          ],
+          "height": 842.0,
+          "page": 1,
+          "width": 595.0
+        }
+      ]
+    },
+    {
+      "description": "跨栏标题 + 左右两栏各两个段落",
+      "id": "native-two-column",
+      "kind": "native",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "id": "b-title",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    66.35,
+                    477.9439,
+                    96.578
+                  ],
+                  "bold": false,
+                  "font_size": 22.0,
+                  "id": "l-title",
+                  "origin": [
+                    72.0,
+                    90.0
+                  ],
+                  "paragraph": 0,
+                  "text": "Two Column Layout with a Spanning Title"
+                }
+              ],
+              "reading_order": 0,
+              "render": "native",
+              "type": "title"
+            },
+            {
+              "id": "b-left-1",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    148.175,
+                    260.9139,
+                    163.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-left1a",
+                  "origin": [
+                    72.0,
+                    160.0
+                  ],
+                  "paragraph": 1,
+                  "text": "Left column first paragraph starts here."
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    163.175,
+                    249.3089,
+                    178.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-left1b",
+                  "origin": [
+                    72.0,
+                    175.0
+                  ],
+                  "paragraph": 1,
+                  "text": "It continues with a second short line."
+                }
+              ],
+              "reading_order": 1,
+              "render": "native",
+              "type": "paragraph"
+            },
+            {
+              "id": "b-left-2",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    203.175,
+                    259.099,
+                    218.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-left2a",
+                  "origin": [
+                    72.0,
+                    215.0
+                  ],
+                  "paragraph": 2,
+                  "text": "Left column second paragraph begins."
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    218.175,
+                    198.555,
+                    233.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-left2b",
+                  "origin": [
+                    72.0,
+                    230.0
+                  ],
+                  "paragraph": 2,
+                  "text": "It also has two short lines."
+                }
+              ],
+              "reading_order": 2,
+              "render": "native",
+              "type": "paragraph"
+            },
+            {
+              "id": "b-right-1",
+              "lines": [
+                {
+                  "bbox": [
+                    365.0,
+                    148.175,
+                    561.2401,
+                    163.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-right1a",
+                  "origin": [
+                    365.0,
+                    160.0
+                  ],
+                  "paragraph": 3,
+                  "text": "Right column first paragraph starts here."
+                },
+                {
+                  "bbox": [
+                    365.0,
+                    163.175,
+                    534.9721,
+                    178.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-right1b",
+                  "origin": [
+                    365.0,
+                    175.0
+                  ],
+                  "paragraph": 3,
+                  "text": "It continues with another short line."
+                }
+              ],
+              "reading_order": 3,
+              "render": "native",
+              "type": "paragraph"
+            },
+            {
+              "id": "b-right-2",
+              "lines": [
+                {
+                  "bbox": [
+                    365.0,
+                    203.175,
+                    559.4251,
+                    218.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-right2a",
+                  "origin": [
+                    365.0,
+                    215.0
+                  ],
+                  "paragraph": 4,
+                  "text": "Right column second paragraph begins."
+                },
+                {
+                  "bbox": [
+                    365.0,
+                    218.175,
+                    514.787,
+                    233.289
+                  ],
+                  "bold": false,
+                  "font_size": 11.0,
+                  "id": "l-right2b",
+                  "origin": [
+                    365.0,
+                    230.0
+                  ],
+                  "paragraph": 4,
+                  "text": "It also contains two short lines."
+                }
+              ],
+              "reading_order": 4,
+              "render": "native",
+              "type": "paragraph"
+            }
+          ],
+          "height": 842.0,
+          "page": 1,
+          "width": 595.0
+        }
+      ]
+    },
+    {
+      "description": "大字号标题紧接正文首行（当前已知限制，基线允许差异）",
+      "id": "resume-title-body",
+      "kind": "native",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "id": "b-title",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    78.5,
+                    218.7,
+                    105.98
+                  ],
+                  "bold": false,
+                  "font_size": 20.0,
+                  "id": "l-title",
+                  "origin": [
+                    72.0,
+                    100.0
+                  ],
+                  "paragraph": 0,
+                  "text": "ALEX MORGAN"
+                }
+              ],
+              "reading_order": 0,
+              "render": "native",
+              "type": "title"
+            },
+            {
+              "id": "b-body",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    101.25,
+                    283.2099,
+                    114.99
+                  ],
+                  "bold": false,
+                  "font_size": 10.0,
+                  "id": "l-body1",
+                  "origin": [
+                    72.0,
+                    112.0
+                  ],
+                  "paragraph": 1,
+                  "text": "Software engineer with ten years of experience."
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    115.25,
+                    273.7599,
+                    128.99
+                  ],
+                  "bold": false,
+                  "font_size": 10.0,
+                  "id": "l-body2",
+                  "origin": [
+                    72.0,
+                    126.0
+                  ],
+                  "paragraph": 1,
+                  "text": "The resume body continues with another line."
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    129.25,
+                    259.31,
+                    142.99
+                  ],
+                  "bold": false,
+                  "font_size": 10.0,
+                  "id": "l-body3",
+                  "origin": [
+                    72.0,
+                    140.0
+                  ],
+                  "paragraph": 1,
+                  "text": "A final line describes the candidate profile."
+                }
+              ],
+              "reading_order": 1,
+              "render": "native",
+              "type": "paragraph"
+            }
+          ],
+          "height": 842.0,
+          "page": 1,
+          "width": 595.0
+        }
+      ]
+    },
+    {
+      "description": "同一单栏内容渲染为纯图片 PDF，走 OCR 路径",
+      "id": "scanned-single-column",
+      "kind": "scanned",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "id": "b-title",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    66.35,
+                    411.922,
+                    96.578
+                  ],
+                  "bold": false,
+                  "font_size": 22.0,
+                  "id": "l-title",
+                  "origin": [
+                    72.0,
+                    90.0
+                  ],
+                  "paragraph": 0,
+                  "text": "Document Understanding Baseline"
+                }
+              ],
+              "reading_order": 0,
+              "render": "native",
+              "type": "title"
+            },
+            {
+              "id": "b-para1",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    137.1,
+                    312.7679,
+                    153.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-p1a",
+                  "origin": [
+                    72.0,
+                    150.0
+                  ],
+                  "paragraph": 1,
+                  "text": "The quick brown fox jumps over the lazy dog."
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    152.1,
+                    327.4679,
+                    168.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-p1b",
+                  "origin": [
+                    72.0,
+                    165.0
+                  ],
+                  "paragraph": 1,
+                  "text": "This sentence is used to test the native pipeline."
+                }
+              ],
+              "reading_order": 1,
+              "render": "native",
+              "type": "paragraph"
+            },
+            {
+              "id": "b-para2",
+              "lines": [
+                {
+                  "bbox": [
+                    72.0,
+                    197.1,
+                    322.7999,
+                    213.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-p2a",
+                  "origin": [
+                    72.0,
+                    210.0
+                  ],
+                  "paragraph": 2,
+                  "text": "A second paragraph follows on the same page."
+                },
+                {
+                  "bbox": [
+                    72.0,
+                    212.1,
+                    325.4279,
+                    228.588
+                  ],
+                  "bold": false,
+                  "font_size": 12.0,
+                  "id": "l-p2b",
+                  "origin": [
+                    72.0,
+                    225.0
+                  ],
+                  "paragraph": 2,
+                  "text": "It contains simple English words for recognition."
+                }
+              ],
+              "reading_order": 2,
+              "render": "native",
+              "type": "paragraph"
+            }
+          ],
+          "height": 842.0,
+          "page": 1,
+          "width": 595.0
+        }
+      ]
+    }
+  ],
+  "schema_version": 1
+}

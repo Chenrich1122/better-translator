@@ -1,0 +1,25 @@
+{
+  "version": "score-v3",
+  "max_tokens": 10,
+  "weights": {
+    "mwe_exact_hard": 100,
+    "mwe_exact_strong": 60,
+    "mwe_exact_soft": 30,
+    "technical_term": 80,
+    "modifier_chunk": 30,
+    "head_chunk": 30,
+    "predicate_verb": 25,
+    "modal_aux": 20,
+    "copula_predicate_collocation": 50,
+    "verb_adj_prep_collocation": 50,
+    "verb_object_to": 60,
+    "copula_complement": 45,
+    "coordinator_separate": 15,
+    "function_word_optional": 10,
+    "relative_that": 15,
+    "subject_predicate_merge_penalty": 80,
+    "split_technical_penalty": 100,
+    "split_collocation_penalty": 80,
+    "overlong_penalty": 20
+  }
+}

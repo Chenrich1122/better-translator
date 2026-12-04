@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+.superpowers/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.idea/

@@ -1,0 +1,6 @@
+# Bundled ONNX weights and the OCR character dictionary must keep their exact
+# bytes; the integration test pins their SHA-256, and line endings matter.
+src/bettertranslator/data/ocr/*.onnx -text
+src/bettertranslator/data/ocr/ppocrv6_dict.txt -text
+# Golden JSONL hashes are byte-exact; keep LF on Windows checkouts.
+tests/data/*.jsonl text eol=lf
